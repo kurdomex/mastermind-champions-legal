@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hesap ve Veri Silme / Account Deletion — Mastermind Champions Manager</title>
+  <style>
+    :root { --bg:#060d17; --card:#0f1d33; --border:#1f3554; --text:#f1f5f9; --muted:#94a3b8; --gold:#fbbf24; --danger:#ef4444; --accent:#38bdf8; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; padding:24px 16px; }
+    main { max-width:780px; margin:0 auto; background:var(--card); border:1px solid var(--border); border-radius:16px; padding:28px; }
+    h1 { color:var(--gold); margin-top:0; font-size:1.65rem; }
+    h2 { color:var(--accent); margin-top:1.5rem; font-size:1.15rem; }
+    .box { background:#18111b; border:1px solid var(--danger); border-radius:12px; padding:16px; margin:16px 0; }
+    a { color:var(--accent); }
+    hr { border:0; border-top:1px solid var(--border); margin:28px 0; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Hesap ve Veri Silme Rehberi</h1>
+  <p><strong>Uygulama:</strong> Mastermind Champions Manager (<code>com.kurdomex.mastermindchampions</code>) — Kurdomex Studio</p>
+
+  <h2>Uygulama İçinden Anında Kalıcı Silme (Önerilen)</h2>
+  <ol>
+    <li><strong>Mastermind Champions Manager</strong> uygulamasını açın.</li>
+    <li>Sağ üstten <strong>Ayarlar (⚙)</strong> ekranına gidin.</li>
+    <li>En alttaki <strong>Gizlilik &amp; Hesap</strong> bölümüne inin.</li>
+    <li><strong>"HESABIMI VE VERİLERİMİ KALICI SİL"</strong> butonuna dokunun ve onaylayın.</li>
+  </ol>
+
+  <div class="box">
+    <strong>Silinen Veriler:</strong>
+    <ul>
+      <li>Firebase Authentication kullanıcı hesabınız</li>
+      <li>Firebase Firestore üzerindeki tüm bulut kariyer kayıtlarınız ve kullanıcı profiliniz (<code>users/{uid}</code> ve <code>career_saves</code>)</li>
+      <li>Cihazınızdaki yerel kariyer ve ayar verileri</li>
+    </ul>
+    <p><strong>Saklanan Veri:</strong> Hiçbir kişisel veri saklanmaz; silme işlemi anında ve geri alınamaz şekilde tamamlanır.</p>
+  </div>
+
+  <h2>Uygulamaya Erişiminiz Yoksa (E-posta ile Silme Talebi)</h2>
+  <p>Uygulamayı sildiyseniz Google Play Store geliştirici iletişim e-postasına hesabınızla ilişkili Google e-posta adresinizi belirterek <em>"Mastermind Champions Manager Hesap Silme Talebi"</em> konusuyla ulaşabilirsiniz; talebiniz en geç 7 gün içinde işleme alınır.</p>
+
+  <hr />
+
+  <h1>Account &amp; Data Deletion (English)</h1>
+  <p>To permanently delete your account and all associated cloud &amp; local data in <strong>Mastermind Champions Manager</strong>:</p>
+  <ol>
+    <li>Open the app and navigate to <strong>Settings (⚙)</strong>.</li>
+    <li>Scroll to <strong>Privacy &amp; Account</strong>.</li>
+    <li>Tap <strong>"DELETE ACCOUNT &amp; ALL DATA"</strong> and confirm.</li>
+  </ol>
+  <p>This immediately and permanently deletes your Firebase Auth account, Firestore user profile, all cloud career saves, and local device saves. Zero personal data is retained after deletion.</p>
+  <p>See also: <a href="privacy-policy.html">Privacy Policy</a></p>
+</main>
+</body>
+</html>
