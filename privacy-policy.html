@@ -25,56 +25,82 @@
   <p class="meta">
     <strong>Geliştirici / Developer:</strong> Kurdomex Studio<br />
     <strong>Paket Adı / Package ID:</strong> <code>com.kurdomex.mastermindchampions</code><br />
-    <strong>Son Güncelleme / Last Updated:</strong> 2026
+    <strong>Son Güncelleme / Last Updated:</strong> Aralık 2026 / December 2026
   </p>
 
   <h2>1. Toplanan Veriler</h2>
-  <p><strong>Mastermind Champions Manager</strong>, tamamen çevrimdışı ve misafir (hesapsız) olarak oynanabilir. Oyunun temel özelliklerini kullanmak için hesap oluşturmak zorunlu değildir.</p>
+  <p><strong>Mastermind Champions Manager</strong>, çevrimdışı ve misafir (hesapsız) olarak oynanabilir. Oyunun temel özelliklerini kullanmak için hesap oluşturmak zorunlu değildir.</p>
   <ul>
-    <li><strong>İsteğe Bağlı Google ile Giriş (Firebase Authentication):</strong> Bulut yedekleme için Google hesabınızla giriş yapmayı seçerseniz yalnızca Firebase Kullanıcı Kimliği (UID) ve görünen adınız işlenir.</li>
+    <li><strong>İsteğe Bağlı Google ile Giriş &amp; Play Games (Firebase Authentication / Google Play Games Services):</strong> Bulut yedekleme için Google hesabınızla giriş yapmayı seçerseniz yalnızca hesap kimliğiniz (Firebase UID), görünen adınız ve e-posta adresiniz kimlik doğrulama ve hesap yönetimi amacıyla işlenir.</li>
     <li><strong>İsteğe Bağlı Bulut Kariyer Kayıtları (Firebase Firestore):</strong> Bulut senkronizasyonu etkinleştirildiğinde kariyer ilerlemeniz (kulüp, kadro, lig durumu) şifreli HTTPS/TLS bağlantısı üzerinden Google Firebase Firestore üzerinde saklanır.</li>
     <li><strong>Yerel Cihaz Verileri:</strong> Kariyer kayıtları, dil ve grafik ayarları cihazınızın özel uygulama depolama alanında (Room/SharedPreferences) tutulur.</li>
   </ul>
 
-  <h2>2. Toplanmayan Veriler</h2>
+  <h2>2. Reklamcılık ve Üçüncü Taraf Hizmetler (Google AdMob)</h2>
+  <p>Uygulamamız, geçiş (interstitial) ve isteğe bağlı ödüllü (rewarded) reklamlar sunmak için <strong>Google AdMob (Google Mobile Ads SDK)</strong> kullanır. Google AdMob, reklam sunumu, reklam performansı ölçümü, analiz ve sahtekarlığı önleme amacıyla aşağıdaki verileri otomatik olarak toplayabilir ve Google reklam iş ortaklarıyla paylaşabilir:</p>
+  <ul>
+    <li><strong>Cihaz veya Diğer Kimlikler:</strong> Android Reklam Kimliği (Advertising ID / <code>AD_ID</code>) ve Uygulama Grubu Kimliği (App Set ID).</li>
+    <li><strong>Yaklaşık Konum:</strong> Yalnızca IP adresinden türetilen ülke/şehir düzeyinde yaklaşık konum bilgisi (kesin GPS konumu kesinlikle alınmaz).</li>
+    <li><strong>Uygulama Etkinliği:</strong> Reklam gösterimleri, reklam etkileşimleri ve ödüllü reklam tamamlama olayları.</li>
+    <li><strong>Uygulama Bilgileri ve Performansı:</strong> Reklam SDK'sına ait kilitlenme günlükleri (crash logs) ve performans/teşhis verileri.</li>
+  </ul>
+  <p>Reklam tercihlerinizi Android cihaz ayarlarından (<em>Ayarlar → Google → Reklamlar</em>) Reklam Kimliğinizi sıfırlayarak veya silerek yönetebilirsiniz. Google'ın verileri nasıl işlediği hakkında ayrıntılı bilgi için <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a> ve <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google İş Ortağı Siteleri ve Uygulamaları</a> sayfalarını inceleyebilirsiniz.</p>
+
+  <h2>3. Toplanmayan Hassas Veriler</h2>
   <p>Uygulama <strong>kesinlikle</strong> aşağıdaki hassas verileri toplamaz veya erişmez:</p>
   <ul>
-    <li>Konum (GPS / ağ konumu)</li>
+    <li>Kesin GPS konumu</li>
     <li>Rehber, SMS, arama kaydı</li>
     <li>Kamera, mikrofon, fotoğraf veya cihaz dosya arşivi</li>
-    <li>Üçüncü taraf reklam takip kimlikleri (Advertising ID) veya davranışsal reklam SDK'ları</li>
+    <li>Sağlık, biyometrik veya banka/kart bilgileri</li>
   </ul>
 
-  <h2>3. Veri Güvenliği ve Paylaşımı</h2>
-  <p>Tüm ağ iletişimi yalnızca şifreli <strong>HTTPS/TLS</strong> protokolü ile yapılır (açık metin HTTP trafiği kapalıdır). Kullanıcı verileri hiçbir üçüncü tarafa satılmaz, kiralanmaz veya pazarlama amacıyla paylaşılmaz. Bulut kayıt altyapısı yalnızca Google Firebase tarafından sağlanır.</p>
+  <h2>4. Veri Güvenliği ve Paylaşımı</h2>
+  <p>Tüm ağ iletişimi yalnızca şifreli <strong>HTTPS/TLS</strong> protokolü ile yapılır (açık metin HTTP trafiği kapalıdır). Hesap ve bulut kariyer verileriniz üçüncü taraflara satılmaz. Bulut altyapısı Google Firebase, reklam altyapısı ise Google AdMob tarafından sağlanır.</p>
 
-  <h2>4. Kalıcı Hesap ve Veri Silme Hakkı</h2>
+  <h2>5. Kalıcı Hesap ve Veri Silme Hakkı</h2>
   <p>Kullanıcılar diledikleri zaman tüm bulut kayıtlarını, Firebase kullanıcı profillerini ve cihazdaki yerel kariyer verilerini kalıcı olarak silebilirler:</p>
   <ul>
     <li><strong>Uygulama İçinden:</strong> <em>Ayarlar → Gizlilik &amp; Hesap → Hesabımı ve Verilerimi Kalıcı Sil</em></li>
     <li><strong>Web Rehberi:</strong> <a href="account-deletion.html">Hesap ve Veri Silme Sayfası (Account Deletion)</a></li>
   </ul>
 
-  <h2>5. Çocukların Gizliliği</h2>
-  <p>Uygulama 13 yaşın altındaki çocuklardan bilerek kişisel bilgi toplamaz. Yanlışlıkla veri toplandığını düşünüyorsanız geliştirici iletişim adresi üzerinden silme talebi gönderebilirsiniz.</p>
+  <h2>6. Çocukların Gizliliği (13+ Yaş Politikası)</h2>
+  <p>Uygulama <strong>13 yaş ve üzeri</strong> kullanıcılar için tasarlanmıştır ve 13 yaşın altındaki çocuklardan bilerek kişisel bilgi toplamaz. Yanlışlıkla veri toplandığını düşünüyorsanız geliştirici iletişim adresi üzerinden silme talebi gönderebilirsiniz.</p>
+
+  <h2>7. İletişim</h2>
+  <p>Gizlilik politikası veya veri silme talepleriniz için bizimle iletişime geçebilirsiniz: <a href="mailto:babahakan971@gmail.com">babahakan971@gmail.com</a></p>
 
   <hr />
 
   <h1>Privacy Policy (English)</h1>
   <h2>1. Information We Collect</h2>
-  <p><strong>Mastermind Champions Manager</strong> is fully playable offline in guest mode without creating an account. If you optionally sign in with Google (Firebase Authentication) to enable cloud save sync, we process only your Firebase User ID (UID), display name, and game career save snapshots stored on Google Firebase Firestore over encrypted HTTPS/TLS.</p>
+  <p><strong>Mastermind Champions Manager</strong> can be played offline in guest mode without creating an account. If you optionally sign in with Google (Firebase Authentication / Google Play Games Services) to enable cloud save sync, we process only your Firebase User ID (UID), display name, email address, and game career save snapshots stored on Google Firebase Firestore over encrypted HTTPS/TLS.</p>
 
-  <h2>2. Data We Do NOT Collect</h2>
-  <p>We do <strong>not</strong> access or collect location, contacts, SMS, call logs, camera, microphone, photos, or third-party advertising tracking identifiers.</p>
+  <h2>2. Advertising &amp; Third-Party Services (Google AdMob)</h2>
+  <p>Our app uses <strong>Google AdMob (Google Mobile Ads SDK)</strong> to display interstitial and optional rewarded ads. To serve ads, measure ad performance, perform analytics, and prevent fraud, Google AdMob may automatically collect and share the following data types:</p>
+  <ul>
+    <li><strong>Device or Other IDs:</strong> Android Advertising ID (<code>AD_ID</code>) and App Set ID.</li>
+    <li><strong>Approximate Location:</strong> General region derived from IP address only (precise GPS location is never requested or collected).</li>
+    <li><strong>App Activity:</strong> App interactions such as ad views, taps, and rewarded ad completions.</li>
+    <li><strong>App Info &amp; Performance:</strong> Crash logs and diagnostic/performance metrics related to ad delivery.</li>
+  </ul>
+  <p>You can reset or delete your Android Advertising ID at any time via your device settings (<em>Settings → Google → Ads</em>) or manage preferences at <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ad Settings</a>. For more details, see the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a>.</p>
 
-  <h2>3. Data Sharing &amp; Security</h2>
-  <p>All network traffic is strictly encrypted in transit via HTTPS/TLS. We never sell or share personal data with third parties. Cloud infrastructure is operated solely by Google Firebase.</p>
+  <h2>3. Sensitive Data We Do NOT Collect</h2>
+  <p>We do <strong>not</strong> access or collect precise GPS location, contacts, SMS, call logs, camera, microphone, photos/media, or device file archives.</p>
 
-  <h2>4. Account &amp; Data Deletion</h2>
+  <h2>4. Data Security &amp; Sharing</h2>
+  <p>All network traffic is strictly encrypted in transit via HTTPS/TLS (cleartext HTTP traffic is disabled). We never sell your personal account or career save data. Cloud infrastructure is operated by Google Firebase, and advertising services are provided by Google AdMob.</p>
+
+  <h2>5. Account &amp; Data Deletion</h2>
   <p>You may permanently delete your Firebase account, all Firestore cloud saves, and all local device saves at any time via <strong>Settings → Privacy &amp; Account → Delete Account &amp; All Data</strong>, or follow the instructions on our <a href="account-deletion.html">Account Deletion page</a>.</p>
 
-  <h2>5. Contact</h2>
-  <p>For privacy inquiries or data removal requests, please contact Kurdomex Studio via the developer support email listed on our Google Play Store page.</p>
+  <h2>6. Children's Privacy</h2>
+  <p>This app is intended for users aged <strong>13 and older</strong>. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided personal data, please contact us for immediate removal.</p>
+
+  <h2>7. Contact</h2>
+  <p>For privacy inquiries or data removal requests, please contact Kurdomex Studio at <a href="mailto:babahakan971@gmail.com">babahakan971@gmail.com</a>.</p>
 </main>
 </body>
 </html>
